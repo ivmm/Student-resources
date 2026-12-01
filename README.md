@@ -187,6 +187,7 @@
 | **[CloudConvert](https://cloudconvert.com/)** | 支持 200+ 格式的在线文件转码利器。 |
 | **[Smallpdf](https://smallpdf.com/)** | 便捷的在线 PDF 转换、压缩与合并工具。 |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | 自动同步 Canvas-LMS 课程课件与文件。 |
+| **[StudyArena](https://studyarena.com)** | 并排比较同一道学习问题的三个 AI 解答，投票后揭晓模型。需注册免费账号。 |
 
 ---
 

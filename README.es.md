@@ -144,6 +144,7 @@ Este repositorio recopila descuentos legítimos y beneficios gratuitos para estu
 | **[CloudConvert](https://cloudconvert.com/)** | Conversor de archivos en línea compatible con más de 200 formatos. |
 | **[Smallpdf](https://smallpdf.com/)** | Herramientas en línea para convertir, comprimir y editar PDF. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Sincroniza automáticamente archivos de cursos desde Canvas LMS. |
+| **[StudyArena](https://studyarena.com)** | Compara tres explicaciones de IA para la misma pregunta de estudio y vota para descubrir qué modelos las generaron. Requiere una cuenta gratuita. |
 
 ---
 

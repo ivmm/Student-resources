@@ -144,6 +144,7 @@ This repository curates legitimate discounts and free perks available to verifie
 | **[CloudConvert](https://cloudconvert.com/)** | Online file converter supporting 200+ formats. |
 | **[Smallpdf](https://smallpdf.com/)** | Online PDF conversion, compression, and editing toolkit. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Automatically syncs course files from Canvas LMS. |
+| **[StudyArena](https://studyarena.com)** | Compare three AI explanations for the same study question and vote to reveal the models. A free account is required. |
 
 ---
 

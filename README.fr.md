@@ -144,6 +144,7 @@ Ce dépôt rassemble des réductions légitimes et des avantages gratuits réser
 | **[CloudConvert](https://cloudconvert.com/)** | Convertisseur de fichiers en ligne prenant en charge plus de 200 formats. |
 | **[Smallpdf](https://smallpdf.com/)** | Boîte à outils en ligne pour convertir, compresser et éditer des PDF. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Synchronisation automatique des supports de cours depuis Canvas LMS. |
+| **[StudyArena](https://studyarena.com)** | Comparez trois explications générées par IA pour une même question de cours, puis votez pour découvrir les modèles. Un compte gratuit est requis. |
 
 ---
 
