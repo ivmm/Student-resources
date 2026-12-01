@@ -144,6 +144,7 @@ Dieses Repository sammelt legale Rabatte und kostenlose Vorteile für Studierend
 | **[CloudConvert](https://cloudconvert.com/)** | Online-Dateikonverter für über 200 Formate. |
 | **[Smallpdf](https://smallpdf.com/)** | Online-Toolkit zum Konvertieren, Komprimieren und Bearbeiten von PDFs. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Synchronisiert automatisch Kursdateien aus Canvas LMS. |
+| **[StudyArena](https://studyarena.com)** | Drei KI-Erklärungen zur selben Lernfrage vergleichen und abstimmen, um die Modelle aufzudecken. Ein kostenloses Konto ist erforderlich. |
 
 ---
 
