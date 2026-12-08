@@ -129,6 +129,7 @@
 | **[OnTheHub 教育商店](https://onthehub.com/)** | 全球 | 学校邮箱 / 机构验证 | 学术软件折扣平台，提供 Parallels Desktop、VMware 等多款专业软件教育折扣。 |
 | **[Student App Centre](https://www.studentappcentre.com/)** | 全球 | 学校邮箱 / 学生证 | 汇集 PDF Expert、Downie、CleanShot X 等欧美独立软件的教育折扣。 |
 | **[Setapp](https://setapp.com/educational-discount)** | 全球 | 学校邮箱 | **8 折优惠（20% off）**，macOS 订阅制应用商店，一个订阅畅享几十款精品收费软件（[软件列表](https://setapp.com/apps)）。 |
+| **[Liite](https://liite.co/education)** | 全球 | 学校邮箱 | 学生与教师购买 Pro / Business 年付套餐 **4 折优惠（60% off）**（Pro 每年 $28.80，原价 $72）：用积木块搭建个人主页（Link in bio）和小型网站，上传 HTML / zip / PDF 即得在线链接，另有短链接与二维码。认证有效期 1 年，可重新认证续期；月付不打折；免费版人人可用。 |
 | **[Minecraft Education](https://education.minecraft.net/en-us/licensing)** | 全球 | 学校账号 / 许可 | 提供免费试用，正式使用需许可证（部分学校已统一购买授权，可直接用学校账号登录）。 |
 | **[包小盒](https://support.baoxiaohe.com/archives/84/)** | 中国大陆 | 学生证 | 3D 包装设计工具，可免费试用 1 个月会员，购买会员享一次 5 折优惠。 |
 
