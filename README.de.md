@@ -141,6 +141,7 @@ Dieses Repository sammelt legale Rabatte und kostenlose Vorteile für Studierend
 | **[AIPress.IM](https://aipress.im)** | Mehrsprachiges KI-Nachrichtenportal mit täglichen Briefings zu neuen Modellen, Forschungspapieren und Branchentrends. |
 | **[aat.ee](https://www.aat.ee)** | Plattform für tägliche Produkt-Launches rund um Startups, KI-Tools und SaaS-Produkte. |
 | **[HiCyou](https://hicyou.com)** | Kostenloses SaaS-Verzeichnis zum Entdecken kuratierter Tools und Einreichen eigener Projekte. |
+| **[Tivrin Resume Checker](https://tivrin.com/tools/resume-score)** | Browserbasierter ATS-Lebenslauf-Check ohne Anmeldung mit Mehrwährungs-Angebotsvergleich, Visa-Sponsor-Prüfung und 500.000+ direkten Arbeitgeber- und Remote-Stellen. |
 | **[CloudConvert](https://cloudconvert.com/)** | Online-Dateikonverter für über 200 Formate. |
 | **[Smallpdf](https://smallpdf.com/)** | Online-Toolkit zum Konvertieren, Komprimieren und Bearbeiten von PDFs. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Synchronisiert automatisch Kursdateien aus Canvas LMS. |

@@ -141,6 +141,7 @@ Ce dépôt rassemble des réductions légitimes et des avantages gratuits réser
 | **[AIPress.IM](https://aipress.im)** | Portail multilingue de veille IA suivant quotidiennement les lancements de modèles, articles de recherche et actualités du secteur. |
 | **[aat.ee](https://www.aat.ee)** | Plateforme quotidienne de découverte de nouveaux produits (startups, outils IA et SaaS). |
 | **[HiCyou](https://hicyou.com)** | Annuaire SaaS gratuit pour explorer des outils sélectionnés et soumettre gratuitement ses projets. |
+| **[Tivrin Resume Checker](https://tivrin.com/tools/resume-score)** | Vérificateur de score ATS de CV sans inscription, comparateur d'offres multi-devises, répertoire de sponsors visa et plus de 500 000 offres directes et en télétravail. |
 | **[CloudConvert](https://cloudconvert.com/)** | Convertisseur de fichiers en ligne prenant en charge plus de 200 formats. |
 | **[Smallpdf](https://smallpdf.com/)** | Boîte à outils en ligne pour convertir, compresser et éditer des PDF. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Synchronisation automatique des supports de cours depuis Canvas LMS. |

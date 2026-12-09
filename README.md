@@ -184,6 +184,7 @@
 | **[AIPress.IM](https://aipress.im)** | 多语言前沿 AI 情报与模型动态门户，每日追踪全球大模型发布、研究论文与行业变化并整理为结构化简报。 |
 | **[aat.ee](https://www.aat.ee)** | 每日新品发布与发现平台，聚合最新创业项目、AI 工具与 SaaS 产品。 |
 | **[HiCyou](https://hicyou.com)** | 免费 SaaS 与创业工具目录，可浏览精选效率工具，也支持免费提交自己的独立项目。 |
+| **[Tivrin Resume Checker](https://tivrin.com/tools/resume-score)** | 无需登录的在线 ATS 简历评分与岗位关键词匹配工具，并聚合 500,000+ 雇主直招与全球远程岗位、多币种 Offer 税后对比与签证赞助查询。 |
 | **[CloudConvert](https://cloudconvert.com/)** | 支持 200+ 格式的在线文件转码利器。 |
 | **[Smallpdf](https://smallpdf.com/)** | 便捷的在线 PDF 转换、压缩与合并工具。 |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | 自动同步 Canvas-LMS 课程课件与文件。 |

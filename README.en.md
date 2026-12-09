@@ -141,6 +141,7 @@ This repository curates legitimate discounts and free perks available to verifie
 | **[AIPress.IM](https://aipress.im)** | Multilingual frontier AI intelligence portal tracking daily model launches, research papers, and industry shifts. |
 | **[aat.ee](https://www.aat.ee)** | Daily product launch discovery platform for startups, AI tools, and SaaS products. |
 | **[HiCyou](https://hicyou.com)** | Free SaaS directory for discovering curated tools and submitting indie startup projects. |
+| **[Tivrin Resume Checker](https://tivrin.com/tools/resume-score)** | Zero-login in-browser ATS resume score checker paired with multi-currency offer comparison, visa sponsor lookup, and 500,000+ direct-employer & remote roles. |
 | **[CloudConvert](https://cloudconvert.com/)** | Online file converter supporting 200+ formats. |
 | **[Smallpdf](https://smallpdf.com/)** | Online PDF conversion, compression, and editing toolkit. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Automatically syncs course files from Canvas LMS. |
