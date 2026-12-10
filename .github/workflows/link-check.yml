@@ -42,6 +42,8 @@ jobs:
             --exclude "c\.duomai\.com"
             --exclude "tb\.j5k6\.com"
             --exclude "navicat\.com"
+            --exclude "trae\.cn/events/student-verification"
+            --exclude "youtube\.com/premium/student"
             README*.md
           fail: false
           output: lychee/out.md
