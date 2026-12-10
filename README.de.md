@@ -69,7 +69,7 @@ Dieses Repository sammelt legale Rabatte und kostenlose Vorteile für Studierend
 | :--- | :--- | :--- | :--- |
 | **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/)** | Weltweit | Kostenlose Registrierung | **10.000 Neurons/Tag** kostenlose Inferenz für Open-Source-KI-Modelle. |
 | **[ElevenLabs](https://elevenlabs.io/pricing)** | Weltweit | Kostenlose Registrierung | **10.000 Credits/Monat** im kostenlosen Tarif für KI-Sprachsynthese. |
-| **[OpenRouter](https://openrouter.ai/)** | Weltweit | Kostenlose Registrierung | Einheitliche API für mehrere `:free`-LLMs; tägliche Limits richten sich nach dem Guthaben-Status ([Limits-Doku](https://openrouter.ai/docs/api-reference/limits)). |
+| **[OpenRouter](https://openrouter.ai/)** | Weltweit | Kostenlose Registrierung | Einheitliche API für mehrere `:free`-LLMs; tägliche Limits richten sich nach dem Guthaben-Status ([Limits-Doku](https://openrouter.ai/docs/api_reference/limits)). |
 
 ---
 
@@ -78,7 +78,7 @@ Dieses Repository sammelt legale Rabatte und kostenlose Vorteile für Studierend
 | Angebot | Region | Nachweis | Wichtigste Vorteile & Hinweise |
 | :--- | :--- | :--- | :--- |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | Weltweit (hochschulabhängig) | Hochschul-E-Mail | Kostenloses Microsoft 365 Education, sofern deine Hochschule teilnimmt. |
-| **[Pantheon for Education](https://pantheon.io/edu)** | Weltweit | Hochschul-E-Mail | Kostenlose Testversion und Bildungspläne für professionelles Webhosting. |
+| **[Pantheon for Education](https://pantheon.io/industry-solutions/education)** | Weltweit | Hochschul-E-Mail | Kostenlose Testversion und Bildungspläne für professionelles Webhosting. |
 
 ---
 
@@ -101,7 +101,7 @@ Dieses Repository sammelt legale Rabatte und kostenlose Vorteile für Studierend
 | **[Sketch](https://www.sketch.com/education/)** | Weltweit | Hochschul-E-Mail / Nachweis | **Kostenlose** macOS-UI/UX-Designlizenz nach Bildungs-Verifizierung. |
 | **[Axure](https://www.axure.com/edu)** | Weltweit | Hochschul-E-Mail / Nachweis | **Kostenlose** Prototyping-Lizenz für Studierende und Lehrkräfte. |
 | **[Shapr3D](https://www.shapr3d.com/education)** | Weltweit | Hochschul-E-Mail / Nachweis | **Kostenlose** Bildungs-CAD-Lizenz für iPad, macOS und Windows. |
-| **[Altium Designer](https://www.altium.com/education/student-licenses)** | Weltweit | Hochschul-E-Mail / Nachweis | **Kostenlose** Studierendenlizenz für professionelles PCB-Design. |
+| **[Altium Designer](https://www.altium.com/education/students)** | Weltweit | Hochschul-E-Mail / Nachweis | **Kostenlose** Studierendenlizenz für professionelles PCB-Design. |
 | **[OriginPro Learning Edition](https://www.originlab.com/OriginProLearning.aspx)** | Weltweit | Hochschul-E-Mail | **6 Monate kostenlos** für wissenschaftliche Diagramme und Datenanalyse. |
 | **[Tableau for Students](https://www.tableau.com/academic/students)** | Weltweit | Studiennachweis | **Kostenlose** Datenvisualisierung, aktuell über **Tableau Desktop Public Edition**. |
 | **[Mathematica](https://www.wolfram.com/mathematica/pricing/students/)** | Weltweit | Studiennachweis | Vergünstigte Studierendenlizenz für Wolfram Mathematica. |
@@ -117,7 +117,7 @@ Dieses Repository sammelt legale Rabatte und kostenlose Vorteile für Studierend
 | **[Taskade](https://www.taskade.com)** | Weltweit | Support mit Studiennachweis kontaktieren | **Kostenloses** Pro-Upgrade für Aufgaben, Notizen und Mindmaps. |
 | **[Apple Music Student](https://support.apple.com/en-us/106008)** | Weltweit | UNiDAYS | Vergünstigtes Studentenabo für bis zu **48 Monate** (Apple-TV-Bundle regional abhängig). |
 | **[Spotify Premium Student](https://www.spotify.com/student/)** | Unterstützte Länder | SheerID | Vergünstigtes Premium-Studentenabo (Preise und Zusatzleistungen je nach Land). |
-| **[Miro for Education](https://miro.com/education/)** | Weltweit | Hochschul-E-Mail / Nachweis | **2 Jahre kostenloser** (verlängerbarer) Team-Workspace für kollaborative Online-Whiteboards mit unbegrenzten Boards. |
+| **[Miro for Education](https://miro.com/education-whiteboard/)** | Weltweit | Hochschul-E-Mail / Nachweis | **2 Jahre kostenloser** (verlängerbarer) Team-Workspace für kollaborative Online-Whiteboards mit unbegrenzten Boards. |
 | **[YouTube Premium Student](https://www.youtube.com/premium/student)** | Unterstützte Länder | SheerID (jährliche Prüfung) | Vergünstigter Studierendentarif für werbefreies YouTube und YouTube Music (Testzeitraum und Preis variieren je nach Land). |
 | **[Amazon Prime Student](https://www.amazon.com/primestudent)** | Unterstützte Länder | Hochschul-E-Mail / Nachweis | Kostenloser Testzeitraum und anschließender Rabatt auf die Prime-Mitgliedschaft (Konditionen je nach Land auf der lokalen Amazon-Seite). |
 

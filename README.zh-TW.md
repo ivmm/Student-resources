@@ -73,9 +73,9 @@
 | :--- | :--- | :--- | :--- |
 | **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/)** | 全球 | 免費註冊 | 每日免費提供 **10,000 Neurons** 推論額度，適合輕量級開源模型 API 實驗。 |
 | **[ElevenLabs](https://elevenlabs.io/pricing)** | 全球 | 免費註冊 | 免費方案每月提供 **10,000 積分** AI 語音合成與配音額度。 |
-| **[OpenRouter](https://openrouter.ai/)** | 全球 | 免費註冊 | 聚合多款 `:free` 免費大模型 API，呼叫上限依帳號累計儲值情況分檔（詳見 [Limits 文件](https://openrouter.ai/docs/api-reference/limits)）。 |
+| **[OpenRouter](https://openrouter.ai/)** | 全球 | 免費註冊 | 聚合多款 `:free` 免費大模型 API，呼叫上限依帳號累計儲值情況分檔（詳見 [Limits 文件](https://openrouter.ai/docs/api_reference/limits)）。 |
 | **[阿里雲百煉（Model Studio）](https://help.aliyun.com/zh/model-studio/new-free-quota)** | 中國大陸 | 阿里雲實名 | **新用戶限時額度**：開通後僅華北 2（北京）地域部分模型各贈 **100 萬 Token**，效期 **90 天**（過期不補，部分模型可能下架）。 |
-| **[火山方舟](https://docs.volcengine.com/docs/ark/free-inference-quota)** | 中國大陸 | 火山引擎實名 | **新用戶一次性額度**：指定豆包系列模型各贈送 **50 萬免費推論 Token**。 |
+| **[火山方舟](https://docs.volcengine.com/docs/ark/free-inference-quota?lang=zh)** | 中國大陸 | 火山引擎實名 | **新用戶一次性額度**：指定豆包系列模型各贈送 **50 萬免費推論 Token**。 |
 | **[魔搭社群（ModelScope）](https://www.modelscope.cn/posts/435591)** | 中國大陸 | 免費註冊 | 社群提供免費魔粒額度，可用於呼叫託管的開源大模型 API（實際每日額度依社群最新公告為準）。 |
 | **[矽基流動（SiliconFlow）](https://www.siliconflow.cn/pricing)** | 中國大陸 | 實名註冊 | 提供多款標註「免費」的 OCR、語音、向量及部分開源模型 API 呼叫。 |
 
@@ -90,7 +90,7 @@
 | **[騰訊雲+校園計畫](https://cloud.tencent.com/act/cps/redirect?redirect=10004&cps_key=6df162ea83f16c8735081aa3200eef38)** | 中國大陸 | 25 歲以下簡化認證 / 學信網 | 提供輕量應用伺服器（2核2G / 2核4G）、CVM 雲端伺服器、資料庫與免費課程等校園特惠（價格與續費規範依活動頁為準）。 |
 | **[華為雲普惠上雲專區](https://activity.huaweicloud.com/discount_area_v5/index.html?fromacct=ab424a84-21f7-4683-b04c-dd9a22d4db6c&utm_source=Y2p3YmJz&utm_medium=cps&utm_campaign=201905)** | 中國大陸（個人普惠） | 個人實名認證（免學生認證） | **個人普惠替代方案**：可透過個人新客/普惠專區選購高性價比 Flexus L 等入門雲端伺服器。 |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | 全球（視學校授權） | 學校信箱 | 微軟免費 Office 365 教育版，須視所屬學校是否採購授權。 |
-| **[Pantheon 學生版](https://pantheon.io/edu)** | 全球 | 學校信箱 | 專業高效能網站託管平台，提供免費試用與教育方案。 |
+| **[Pantheon 學生版](https://pantheon.io/industry-solutions/education)** | 全球 | 學校信箱 | 專業高效能網站託管平台，提供免費試用與教育方案。 |
 
 ---
 
@@ -137,7 +137,7 @@
 | 項目 | 適用地區 | 認證方式 | 核心權益與說明 |
 | :--- | :--- | :--- | :--- |
 | **[Notion](https://www.notion.so/student)** | 全球 | 學校信箱 / GitHub 學生包 | **免費**升級 Plus 個人教育版，整合筆記、知識庫與任務管理的協作平台。 |
-| **[Miro for Education](https://miro.com/education/)** | 全球 | 學校信箱 / 學生證明 | **免費 2 年**（可續期）線上協作白板團隊版，支援無限畫板，分組討論與腦力激盪利器。 |
+| **[Miro for Education](https://miro.com/education-whiteboard/)** | 全球 | 學校信箱 / 學生證明 | **免費 2 年**（可續期）線上協作白板團隊版，支援無限畫板，分組討論與腦力激盪利器。 |
 | **[Taskade](https://www.taskade.com)** | 全球 | 聯繫客服提供學生證明 | **免費**升級專業版，結合待辦清單、心智圖、筆記與即時協作。 |
 | **[語雀 公益計畫](https://www.yuque.com/about/welfare)** | 中國大陸 | `.edu.cn` 教育信箱 | **免費 1 年**個人專業版公益計畫（在學期間每年可續訂），文件與知識庫協作工具。 |
 | **[WPS Office 教育專區](https://www.wps.cn/)** | 中國大陸 | 學信網 / 校園認證 | 於官網或 App 進入學生/教育專區認證，享專屬範本與 PDF 等學習辦公權益。 |
@@ -170,7 +170,7 @@
 | **支付寶學生特惠** | 中國大陸 | 支付寶校園認證 | 於支付寶搜尋「學生特惠」，整合話費、娛樂與消費福利。 |
 | **京東校園** | 中國大陸 | 京東 App 搜尋「京東校園」 | 完成學信網認證享學生特價、專屬折價券與部分數位/會員學生價。 |
 | **順豐學生會員** | 中國大陸 | 順豐小程式認證 | 免費認證享每年最高 208 元人民幣寄件福利。 |
-| **音樂會 / 劇院學生通道** | 中國大陸（多城市） | 學生證 / 研究生證 | 演出前憑學生證購買優惠餘座或限量學生票：<br>• [北京-國家大劇院](https://www.chncpa.org/bzzx/gkyc_398/201607/t20160725_39960.shtml)<br>• [西安-西安音樂廳](https://raw.githubusercontent.com/LouisYZK/picrepo/main/202205211608680.png)<br>• [上海-凱迪拉克·上海音樂廳](https://www.shanghaiconcerthall.com.cn/) / [上海交響樂團](https://www.shsymphony.cn/) |
+| **音樂會 / 劇院學生通道** | 中國大陸（多城市） | 學生證 / 研究生證 | 演出前憑學生證購買優惠餘座或限量學生票：<br>• [北京-國家大劇院](https://www.chncpa.org/bzzx/gkyc_398/201607/t20160725_39960.shtml)<br>• [西安-西安音樂廳](https://raw.githubusercontent.com/LouisYZK/picrepo/main/202205211608680.png)<br>• [上海-凱迪拉克·上海音樂廳](https://www.shanghaiconcerthall.com.cn/) / [上海交響樂團](https://www.shsymphony.cn/symphonypc/index.html) |
 
 ---
 
