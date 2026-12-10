@@ -69,7 +69,7 @@ Este repositorio recopila descuentos legítimos y beneficios gratuitos para estu
 | :--- | :--- | :--- | :--- |
 | **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/)** | Global | Registro gratuito | **10,000 Neurons/día** gratis para inferencia de modelos de IA de código abierto. |
 | **[ElevenLabs](https://elevenlabs.io/pricing)** | Global | Registro gratuito | **10,000 créditos/mes** en el nivel gratuito para síntesis de voz con IA. |
-| **[OpenRouter](https://openrouter.ai/)** | Global | Registro gratuito | API unificada con acceso a varios LLM `:free`; los límites diarios dependen del nivel de créditos de la cuenta ([doc. Limits](https://openrouter.ai/docs/api-reference/limits)). |
+| **[OpenRouter](https://openrouter.ai/)** | Global | Registro gratuito | API unificada con acceso a varios LLM `:free`; los límites diarios dependen del nivel de créditos de la cuenta ([doc. Limits](https://openrouter.ai/docs/api_reference/limits)). |
 
 ---
 
@@ -78,7 +78,7 @@ Este repositorio recopila descuentos legítimos y beneficios gratuitos para estu
 | Recurso | Región | Verificación | Beneficios clave y Notas |
 | :--- | :--- | :--- | :--- |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | Global (según institución) | Correo universitario | Acceso gratuito a Microsoft 365 Educación si tu institución participa. |
-| **[Pantheon for Education](https://pantheon.io/edu)** | Global | Correo universitario | Prueba gratuita y planes académicos para alojamiento web de alto rendimiento. |
+| **[Pantheon for Education](https://pantheon.io/industry-solutions/education)** | Global | Correo universitario | Prueba gratuita y planes académicos para alojamiento web de alto rendimiento. |
 
 ---
 
@@ -101,7 +101,7 @@ Este repositorio recopila descuentos legítimos y beneficios gratuitos para estu
 | **[Sketch](https://www.sketch.com/education/)** | Global | Correo universitario / Comprobante | Licencia **gratuita** de diseño UI/UX en macOS tras verificación educativa. |
 | **[Axure](https://www.axure.com/edu)** | Global | Correo universitario / Comprobante | Licencia **gratuita** de prototipado para estudiantes y profesores. |
 | **[Shapr3D](https://www.shapr3d.com/education)** | Global | Correo universitario / Comprobante | Licencia educativa CAD **gratuita** para iPad, macOS y Windows. |
-| **[Altium Designer](https://www.altium.com/education/student-licenses)** | Global | Correo universitario / Comprobante | Licencia estudiantil **gratuita** para diseño profesional de PCB. |
+| **[Altium Designer](https://www.altium.com/education/students)** | Global | Correo universitario / Comprobante | Licencia estudiantil **gratuita** para diseño profesional de PCB. |
 | **[OriginPro Learning Edition](https://www.originlab.com/OriginProLearning.aspx)** | Global | Correo universitario | Licencia **gratuita de 6 meses** para gráficos científicos y análisis de datos. |
 | **[Tableau for Students](https://www.tableau.com/academic/students)** | Global | Verificación estudiantil | Software **gratuito** de visualización de datos, actualmente mediante **Tableau Desktop Public Edition**. |
 | **[Mathematica](https://www.wolfram.com/mathematica/pricing/students/)** | Global | Comprobante estudiantil | Precios con descuento para estudiantes en Wolfram Mathematica. |
@@ -117,7 +117,7 @@ Este repositorio recopila descuentos legítimos y beneficios gratuitos para estu
 | **[Taskade](https://www.taskade.com)** | Global | Contactar soporte con comprobante | Actualización **gratuita** a Pro para tareas, notas y mapas mentales colaborativos. |
 | **[Apple Music Estudiantes](https://support.apple.com/en-us/106008)** | Global | UNiDAYS | Tarifa estudiantil hasta por **48 meses** (la disponibilidad de Apple TV incluido varía por región). |
 | **[Spotify Premium Estudiantes](https://www.spotify.com/student/)** | Regiones elegibles | SheerID | Suscripción Premium Estudiantes con descuento (precios y beneficios varían según el país). |
-| **[Miro for Education](https://miro.com/education/)** | Global | Correo universitario / Comprobante | Espacio de equipo **gratuito durante 2 años** (renovable) para pizarras colaborativas en línea con tableros ilimitados. |
+| **[Miro for Education](https://miro.com/education-whiteboard/)** | Global | Correo universitario / Comprobante | Espacio de equipo **gratuito durante 2 años** (renovable) para pizarras colaborativas en línea con tableros ilimitados. |
 | **[YouTube Premium Estudiantes](https://www.youtube.com/premium/student)** | Regiones elegibles | SheerID (revisión anual) | Tarifa mensual con descuento para YouTube sin anuncios y YouTube Music (el periodo de prueba y el precio varían según el país). |
 | **[Amazon Prime Student](https://www.amazon.com/primestudent)** | Países elegibles | Correo universitario / Comprobante | Periodo de prueba estudiantil seguido de descuento en la membresía Prime (duración y descuento varían según el país). |
 

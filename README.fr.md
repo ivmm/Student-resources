@@ -69,7 +69,7 @@ Ce dépôt rassemble des réductions légitimes et des avantages gratuits réser
 | :--- | :--- | :--- | :--- |
 | **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/)** | Mondial | Inscription gratuite | **10 000 Neurons/jour** gratuits pour l'inférence de modèles IA open source. |
 | **[ElevenLabs](https://elevenlabs.io/pricing)** | Mondial | Inscription gratuite | **10 000 crédits/mois** gratuits pour la synthèse vocale par IA. |
-| **[OpenRouter](https://openrouter.ai/)** | Mondial | Inscription gratuite | API unifiée donnant accès à plusieurs LLM `:free` ; les limites dépendent du niveau de crédits du compte ([doc Limits](https://openrouter.ai/docs/api-reference/limits)). |
+| **[OpenRouter](https://openrouter.ai/)** | Mondial | Inscription gratuite | API unifiée donnant accès à plusieurs LLM `:free` ; les limites dépendent du niveau de crédits du compte ([doc Limits](https://openrouter.ai/docs/api_reference/limits)). |
 
 ---
 
@@ -78,7 +78,7 @@ Ce dépôt rassemble des réductions légitimes et des avantages gratuits réser
 | Ressource | Région | Vérification | Avantages clés & Remarques |
 | :--- | :--- | :--- | :--- |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | Mondial (selon établissement) | E-mail universitaire | Accès gratuit à Microsoft 365 Éducation si votre établissement est éligible. |
-| **[Pantheon for Education](https://pantheon.io/edu)** | Mondial | E-mail universitaire | Essai gratuit et offres éducatives pour l'hébergement web haute performance. |
+| **[Pantheon for Education](https://pantheon.io/industry-solutions/education)** | Mondial | E-mail universitaire | Essai gratuit et offres éducatives pour l'hébergement web haute performance. |
 
 ---
 
@@ -101,7 +101,7 @@ Ce dépôt rassemble des réductions légitimes et des avantages gratuits réser
 | **[Sketch](https://www.sketch.com/education/)** | Mondial | E-mail universitaire / Justificatif | Licence macOS de design UI/UX **gratuite** après vérification académique. |
 | **[Axure](https://www.axure.com/edu)** | Mondial | E-mail universitaire / Justificatif | Licence **gratuite** de prototypage pour étudiants et enseignants. |
 | **[Shapr3D](https://www.shapr3d.com/education)** | Mondial | E-mail universitaire / Justificatif | Licence CAO éducative **gratuite** sur iPad, macOS et Windows. |
-| **[Altium Designer](https://www.altium.com/education/student-licenses)** | Mondial | E-mail universitaire / Justificatif | Licence étudiante **gratuite** pour la conception professionnelle de PCB. |
+| **[Altium Designer](https://www.altium.com/education/students)** | Mondial | E-mail universitaire / Justificatif | Licence étudiante **gratuite** pour la conception professionnelle de PCB. |
 | **[OriginPro Learning Edition](https://www.originlab.com/OriginProLearning.aspx)** | Mondial | E-mail universitaire | Licence **gratuite de 6 mois** pour les graphiques scientifiques et l'analyse de données. |
 | **[Tableau for Students](https://www.tableau.com/academic/students)** | Mondial | Vérification étudiante | Logiciel **gratuit** de visualisation de données, fourni via **Tableau Desktop Public Edition**. |
 | **[Mathematica](https://www.wolfram.com/mathematica/pricing/students/)** | Mondial | Justificatif étudiant | Tarifs étudiants réduits pour Wolfram Mathematica. |
@@ -117,7 +117,7 @@ Ce dépôt rassemble des réductions légitimes et des avantages gratuits réser
 | **[Taskade](https://www.taskade.com)** | Mondial | Contacter le support avec justificatif | Passage **gratuit** au plan Pro pour tâches, notes et cartes mentales collaboratives. |
 | **[Apple Music Étudiant](https://support.apple.com/en-us/106008)** | Mondial | UNiDAYS | Tarif étudiant jusqu'à **48 mois** (l'accès inclus à Apple TV varie selon la région). |
 | **[Spotify Premium Étudiant](https://www.spotify.com/student/)** | Pays éligibles | SheerID | Abonnement Premium Étudiant à tarif réduit (tarifs et bonus variables selon le pays). |
-| **[Miro for Education](https://miro.com/education/)** | Mondial | E-mail universitaire / Justificatif | Espace d'équipe **gratuit pendant 2 ans** (renouvelable) pour tableaux blancs collaboratifs illimités. |
+| **[Miro for Education](https://miro.com/education-whiteboard/)** | Mondial | E-mail universitaire / Justificatif | Espace d'équipe **gratuit pendant 2 ans** (renouvelable) pour tableaux blancs collaboratifs illimités. |
 | **[YouTube Premium Étudiant](https://www.youtube.com/premium/student)** | Pays éligibles | SheerID (vérification annuelle) | Tarif étudiant réduit pour YouTube sans publicité et YouTube Music (période d'essai et prix variables selon le pays). |
 | **[Amazon Prime Student](https://www.amazon.com/primestudent)** | Pays éligibles | E-mail universitaire / Justificatif | Période d'essai étudiante suivie d'une remise sur l'abonnement Prime (durée et remise variables selon le pays). |
 

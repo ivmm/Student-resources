@@ -69,7 +69,7 @@ This repository curates legitimate discounts and free perks available to verifie
 | :--- | :--- | :--- | :--- |
 | **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/)** | Global | Free signup | **10,000 Neurons/day** free inference quota for open-source AI models. |
 | **[ElevenLabs](https://elevenlabs.io/pricing)** | Global | Free signup | **10,000 credits/month** free tier for AI text-to-speech and voice synthesis. |
-| **[OpenRouter](https://openrouter.ai/)** | Global | Free signup | Unified API access to multiple `:free` LLM models; daily rate limits scale by account credit tier (see [Limits docs](https://openrouter.ai/docs/api-reference/limits)). |
+| **[OpenRouter](https://openrouter.ai/)** | Global | Free signup | Unified API access to multiple `:free` LLM models; daily rate limits scale by account credit tier (see [Limits docs](https://openrouter.ai/docs/api_reference/limits)). |
 
 ---
 
@@ -78,7 +78,7 @@ This repository curates legitimate discounts and free perks available to verifie
 | Resource | Region | Verification | Key Perks & Notes |
 | :--- | :--- | :--- | :--- |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | Global (school-dependent) | School email | Free Microsoft 365 Education access if your institution participates. |
-| **[Pantheon for Education](https://pantheon.io/edu)** | Global | School email | Free trial and academic plans for high-performance website hosting. |
+| **[Pantheon for Education](https://pantheon.io/industry-solutions/education)** | Global | School email | Free trial and academic plans for high-performance website hosting. |
 
 ---
 
@@ -101,7 +101,7 @@ This repository curates legitimate discounts and free perks available to verifie
 | **[Sketch](https://www.sketch.com/education/)** | Global | School email / Student proof | **Free** macOS UI/UX design license for verified students and educators. |
 | **[Axure](https://www.axure.com/edu)** | Global | School email / Student proof | **Free** prototyping and wireframing license for students and teachers. |
 | **[Shapr3D](https://www.shapr3d.com/education)** | Global | School email / Student proof | **Free** educational CAD modeling license for iPad, macOS, and Windows. |
-| **[Altium Designer](https://www.altium.com/education/student-licenses)** | Global | School email / Student proof | **Free** student license for professional PCB design. |
+| **[Altium Designer](https://www.altium.com/education/students)** | Global | School email / Student proof | **Free** student license for professional PCB design. |
 | **[OriginPro Learning Edition](https://www.originlab.com/OriginProLearning.aspx)** | Global | School email | **Free 6-month** scientific graphing and data analysis license. |
 | **[Tableau for Students](https://www.tableau.com/academic/students)** | Global | Student verification | **Free** data visualization software, now provided via **Tableau Desktop Public Edition**. |
 | **[Mathematica](https://www.wolfram.com/mathematica/pricing/students/)** | Global | Student proof | Discounted student pricing for Wolfram Mathematica. |
@@ -117,7 +117,7 @@ This repository curates legitimate discounts and free perks available to verifie
 | **[Taskade](https://www.taskade.com)** | Global | Contact support with student proof | **Free** Pro upgrade for collaborative tasks, notes, and mind maps. |
 | **[Apple Music Student](https://support.apple.com/en-us/106008)** | Global | UNiDAYS | Discounted student subscription for up to **48 months** (bundled Apple TV availability varies by region). |
 | **[Spotify Premium Student](https://www.spotify.com/student/)** | Supported regions | SheerID | Discounted Premium Student subscription (pricing and bundled perks vary by country). |
-| **[Miro for Education](https://miro.com/education/)** | Global | School email / Student proof | **Free 2-year** renewable team workspace for collaborative online whiteboarding with unlimited boards. |
+| **[Miro for Education](https://miro.com/education-whiteboard/)** | Global | School email / Student proof | **Free 2-year** renewable team workspace for collaborative online whiteboarding with unlimited boards. |
 | **[YouTube Premium Student](https://www.youtube.com/premium/student)** | Supported regions | SheerID (annual check) | Discounted student monthly rate for ad-free YouTube and YouTube Music (trial duration and pricing vary by country). |
 | **[Amazon Prime Student](https://www.amazon.com/primestudent)** | Supported countries | School email / Proof of status | Student trial period followed by discounted Prime membership (trial length and discount vary by country; check local Amazon site). |
 
