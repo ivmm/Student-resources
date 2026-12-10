@@ -129,7 +129,7 @@
 | **[OnTheHub 教育商店](https://onthehub.com/)** | 全球 | 學校信箱 / 機構驗證 | 學術軟體折扣平台，涵蓋 Parallels Desktop、VMware 等多款軟體教育折扣。 |
 | **[Student App Centre](https://www.studentappcentre.com/)** | 全球 | 學校信箱 / 學生證 | 彙整 PDF Expert、Downie、CleanShot X 等數十款歐美獨立軟體教育優惠。 |
 | **[Setapp](https://setapp.com/educational-discount)** | 全球 | 學校信箱 | **8 折優惠（20% off）**，macOS 訂閱制應用商店，單一訂閱暢享數十款付費軟體（[可用清單](https://setapp.com/apps)）。 |
-| **[Liite](https://liite.co/education)** | 全球 | 學校信箱 | 學生與教師購買 Pro / Business 年繳方案 **4 折優惠（60% off）**（Pro 每年 $28.80，原價 $72）：用區塊建立個人連結頁（Link in bio）與小型網站，上傳 HTML / zip / PDF 即得線上連結，另有短網址與 QR Code。認證效期 1 年，可重新認證續期；月繳不打折；免費方案人人可用。 |
+| **[Liite](https://liite.co/education)** | 全球 | 學校信箱 | **4 折優惠（60% off）**（僅限年繳 Pro / Business，可按年續期），個人主頁與輕量建站、短網址及 QR Code 工具。 |
 | **[Minecraft Education](https://education.minecraft.net/en-us/licensing)** | 全球 | 學校帳號 / 授權 | 提供免費試用，正式使用需授權（部分學校已統一採購，可直接以學校帳號登入）。 |
 | **[包小盒](https://support.baoxiaohe.com/archives/84/)** | 中國大陸 | 學生證 | 3D 包裝設計工具，免費試用 1 個月會員，購買會員享一次 5 折優惠。 |
 

@@ -112,7 +112,7 @@ This repository curates legitimate discounts and free perks available to verifie
 | **[OnTheHub](https://onthehub.com/)** | Global | School email / Institution check | Academic software marketplace with discounts on Parallels, VMware, and more. |
 | **[Student App Centre](https://www.studentappcentre.com/)** | Global | School email / Student ID | Curated student discounts on indie apps like PDF Expert, Downie, and CleanShot X. |
 | **[Setapp](https://setapp.com/educational-discount)** | Global | School email | **20% off** educational discount for the macOS curated app subscription ([app list](https://setapp.com/apps)). |
-| **[Liite](https://liite.co/education)** | Global | School email | **60% off** yearly Pro and Business plans (Pro $28.80/yr instead of $72) for students and educators: link-in-bio pages and small websites from blocks, uploaded HTML/zip/PDF sites, short links and QR codes. Approval lasts 1 year and can be renewed; monthly plans not discounted; free plan for everyone. |
+| **[Liite](https://liite.co/education)** | Global | School email | **60% off** yearly Pro and Business plans (renewable annually) for link-in-bio pages, lightweight websites, short links, and QR codes. |
 | **[Minecraft Education](https://education.minecraft.net/en-us/licensing)** | Global | School account / License | Free trial available; full access requires a license (many schools provide accounts). |
 | **[Notion Education](https://www.notion.so/student)** | Global | School email / GitHub Student Pack | **Free** Notion Plus plan for individual students and educators. |
 | **[Taskade](https://www.taskade.com)** | Global | Contact support with student proof | **Free** Pro upgrade for collaborative tasks, notes, and mind maps. |
