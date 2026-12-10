@@ -30,7 +30,7 @@ This repository curates legitimate discounts and free perks available to verifie
 
 ### 🧭 Quick Navigation
 
-[🎒 Student Packs](#-student-packs) · [🤖 AI Tools](#-ai-tools) · [⌨️ Cloud Services](#️-cloud-services) · [💻 Hardware](#-hardware) · [💿 Software & Subscriptions](#-software--subscriptions) · [✈️ Travel](#️-travel) · [📝 Recommended Tools & Websites](#-recommended-tools--websites)
+[🎒 Student Packs](#-student-packs) · [🤖 AI Tools](#-ai-tools) · [⌨️ Cloud Services](#️-cloud-services) · [🌐 Free Web Hosting & Dev Resources](#-free-web-hosting--dev-resources) · [💻 Hardware](#-hardware) · [💿 Software & Subscriptions](#-software--subscriptions) · [✈️ Travel](#️-travel) · [📝 Recommended Tools & Websites](#-recommended-tools--websites)
 
 ---
 
@@ -79,6 +79,34 @@ This repository curates legitimate discounts and free perks available to verifie
 | :--- | :--- | :--- | :--- |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | Global (school-dependent) | School email | Free Microsoft 365 Education access if your institution participates. |
 | **[Pantheon for Education](https://pantheon.io/industry-solutions/education)** | Global | School email | Free trial and academic plans for high-performance website hosting. |
+
+---
+
+## 🌐 Free Web Hosting & Dev Resources
+
+> 💡 **Note**: This section curates **generous free-tier web infrastructure** open to all developers (no student verification required) along with **domain deal tracking**, ideal for personal portfolios, coursework, capstone projects, and indie prototypes.
+
+### 🚀 Free Hosting, Edge, Databases & Email (Not Student-Exclusive)
+
+| Resource | Category | Access | Free Tier Highlights & Notes |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare](https://www.cloudflare.com/)** | CDN / Edge / Storage | Free signup | Free **CDN, DNS, and SSL**, plus generous free tiers for **Workers, Pages, D1, and R2**—a staple for zero-cost web hosting. |
+| **[Vercel](https://vercel.com/pricing)** | Web & Full-Stack Hosting | Free signup | **Hobby free tier** with Git-based deployments and global edge network for Next.js, Astro, and frontend apps (non-commercial personal use). |
+| **[GitHub Pages](https://pages.github.com/)** | Static Hosting | GitHub account | Free static site hosting directly from GitHub repositories with custom domains and automatic HTTPS. |
+| **[Netlify](https://www.netlify.com/pricing/)** | Static & Jamstack Hosting | Free signup | Free static site hosting with Git deploy previews and Serverless Functions for blogs and lightweight web apps. |
+| **[Render](https://render.com/pricing)** | Web Services & Static Sites | Free signup | Free static site hosting and lightweight backend web services (free web services spin down after inactivity). |
+| **[Fly.io](https://docs.fly.io/about/pricing)** | Edge Container Hosting | Signup + card | Usage-based global container platform suited for small Docker backends and full-stack apps (check official pricing for current billing and small-invoice waivers). |
+| **[Neon](https://neon.com/pricing)** | Serverless Database | Free signup | Free **Serverless PostgreSQL** tier with autoscaling, scale-to-zero, and database branching—pairs cleanly with serverless frontends. |
+| **[Supabase](https://supabase.com/pricing)** | Open-Source BaaS / DB | Free signup | Free **PostgreSQL**, Auth, Storage, and Edge Functions (free projects pause after prolonged inactivity). |
+| **[Turso](https://turso.tech/pricing)** | Edge Database | Free signup | Distributed edge **SQLite (libSQL)** database with a free tier tailored for low-latency, read-heavy apps. |
+| **[Upstash](https://upstash.com/pricing/redis)** | Cache & Queues | Free signup | Free tier for **Serverless Redis** and messaging queues, great for caching, sessions, and rate limiting. |
+| **[Resend](https://resend.com/pricing)** | Transactional Email API | Free signup | Developer-friendly email API with a free tier of **3,000 emails/month** (100/day) and custom domain support. |
+
+### 🏷️ Domain Deals & Price Comparison
+
+| Resource | Category | Access | Key Features & Notes |
+| :--- | :--- | :--- | :--- |
+| **[FooDomain](https://foodomain.com/)** | Domain Price Comparison | Free access | Compares registration, renewal, and transfer prices across **70+ registrars**, including **3-year total cost**, availability checks, and live promo codes to help find affordable domains. |
 
 ---
 

@@ -31,7 +31,7 @@
 
 ### 🧭 快速导航
 
-[🎒 学生包](#-学生包) · [🤖 AI 工具优惠](#-ai-工具优惠) · [⌨️ 云服务优惠](#️-云服务优惠) · [💻 硬件优惠](#-硬件优惠) · [💿 软件与订阅](#-软件与订阅) · [😋 吃喝玩乐与出行](#-吃喝玩乐与出行) · [📝 推荐软件与网站](#-推荐软件与网站) · [📒 成长建议](#-成长建议)
+[🎒 学生包](#-学生包) · [🤖 AI 工具优惠](#-ai-工具优惠) · [⌨️ 云服务优惠](#️-云服务优惠) · [🌐 免费建站与开发资源](#-免费建站与开发资源) · [💻 硬件优惠](#-硬件优惠) · [💿 软件与订阅](#-软件与订阅) · [😋 吃喝玩乐与出行](#-吃喝玩乐与出行) · [📝 推荐软件与网站](#-推荐软件与网站) · [📒 成长建议](#-成长建议)
 
 ---
 
@@ -91,6 +91,34 @@
 | **[华为云普惠上云专区](https://activity.huaweicloud.com/discount_area_v5/index.html?fromacct=ab424a84-21f7-4683-b04c-dd9a22d4db6c&utm_source=Y2p3YmJz&utm_medium=cps&utm_campaign=201905)** | 中国大陆（个人普惠） | 个人实名认证（无需学生认证） | **个人普惠替代方案**：原校园计划入口已调整，可通过个人新客/普惠专区选购高性价比的 Flexus L 实例等入门云服务器。 |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | 全球（视学校授权） | 学校邮箱 | 微软提供的免费 Office 365 教育版，中国大陆多数高校未接入，视学校是否采购授权而定。 |
 | **[Pantheon 学生版](https://pantheon.io/industry-solutions/education)** | 全球 | 学校邮箱 | 提供免费试用与教育方案，专业高性能网站托管平台。 |
+
+---
+
+## 🌐 免费建站与开发资源
+
+> 💡 **说明**：本专区整理面向所有开发者的**长期免费建站基建**（无需学生认证）以及**域名比价与优惠收集**，适合搭建个人博客、课程项目、毕业设计与独立 SaaS 原型。
+
+### 🚀 免费托管、网络、数据库与邮件（非学生专属）
+
+| 项目 | 类别 | 使用门槛 | 核心免费资源与说明 |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare](https://www.cloudflare.com/)** | CDN / 边缘计算 / 存储 | 免费注册 | 提供免费 **CDN、DNS 解析、自动 SSL**，以及 **Workers、Pages、D1、R2** 等免费档，零成本建站首选。 |
+| **[Vercel](https://vercel.com/pricing)** | 网页与全栈托管 | 免费注册 | **Hobby 免费档**支持 Next.js、Astro、React 等前端与全栈项目 Git 自动部署及全球边缘加速（限非商业个人项目）。 |
+| **[GitHub Pages](https://pages.github.com/)** | 静态网站托管 | GitHub 账号 | 免费托管开源仓库的静态站点、文档与个人博客，原生支持自定义域名与自动 HTTPS。 |
+| **[Netlify](https://www.netlify.com/pricing/)** | 静态与 Jamstack 托管 | 免费注册 | 提供免费静态站点托管、Git 自动构建预览与 Serverless Functions，适合博客与轻量前端项目。 |
+| **[Render](https://render.com/pricing)** | Web 服务与静态托管 | 免费注册 | 支持免费托管静态站与轻量后端 Web 服务（免费 Web 服务闲置一段时间后会自动休眠，首次唤醒有延迟）。 |
+| **[Fly.io](https://docs.fly.io/about/pricing)** | 边缘容器托管 | 注册并绑卡 | 按量计费的全球边缘容器平台，适合部署小型 Docker 后端与全栈应用（实际计费与小额账单减免以官方实时定价页为准）。 |
+| **[Neon](https://neon.com/pricing)** | Serverless 数据库 | 免费注册 | 提供 **Serverless PostgreSQL** 免费档，支持按需自动缩容与数据库分支，非常适合搭配 Vercel 等无服务器平台。 |
+| **[Supabase](https://supabase.com/pricing)** | 开源 BaaS / 数据库 | 免费注册 | 提供免费 **PostgreSQL 数据库**、用户认证（Auth）、对象存储与 Edge Functions（免费项目长期无活动会自动暂停）。 |
+| **[Turso](https://turso.tech/pricing)** | 边缘数据库 | 免费注册 | 基于 libSQL 的分布式边缘 **SQLite** 数据库，免费档适合低延迟读多写少的轻量全栈应用。 |
+| **[Upstash](https://upstash.com/pricing/redis)** | 缓存与队列 | 免费注册 | 提供 **Serverless Redis** 与消息队列免费档，按请求计费，适合 Serverless 项目的缓存、会话与限流。 |
+| **[Resend](https://resend.com/pricing)** | 事务邮件 API | 免费注册 | 面向开发者的现代邮件发送 API，免费档提供每月 **3,000 封**（每日 100 封）发送额度，支持自定义域名。 |
+
+### 🏷️ 域名比价与优惠收集
+
+| 项目 | 类别 | 使用门槛 | 核心功能与说明 |
+| :--- | :--- | :--- | :--- |
+| **[FooDomain](https://foodomain.com/)** | 域名比价与优惠 | 免费访问 | 聚合 **70+ 域名注册商**的实时注册、续费与转入价格对比，支持查看 **3 年综合成本**、域名可用性查询与最新优惠码，帮你快速找到便宜靠谱的域名注册渠道。 |
 
 ---
 

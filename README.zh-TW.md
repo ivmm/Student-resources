@@ -31,7 +31,7 @@
 
 ### 🧭 快速導覽
 
-[🎒 學生禮包](#-學生禮包) · [🤖 AI 工具優惠](#-ai-工具優惠) · [⌨️ 雲端服務優惠](#️-雲端服務優惠) · [💻 硬體優惠](#-硬體優惠) · [💿 軟體與訂閱](#-軟體與訂閱) · [😋 吃喝玩樂與交通](#-吃喝玩樂與交通) · [📝 推薦軟體與網站](#-推薦軟體與網站) · [📒 大學建議](#-大學建議)
+[🎒 學生禮包](#-學生禮包) · [🤖 AI 工具優惠](#-ai-工具優惠) · [⌨️ 雲端服務優惠](#️-雲端服務優惠) · [🌐 免費建站與開發資源](#-免費建站與開發資源) · [💻 硬體優惠](#-硬體優惠) · [💿 軟體與訂閱](#-軟體與訂閱) · [😋 吃喝玩樂與交通](#-吃喝玩樂與交通) · [📝 推薦軟體與網站](#-推薦軟體與網站) · [📒 大學建議](#-大學建議)
 
 ---
 
@@ -91,6 +91,34 @@
 | **[華為雲普惠上雲專區](https://activity.huaweicloud.com/discount_area_v5/index.html?fromacct=ab424a84-21f7-4683-b04c-dd9a22d4db6c&utm_source=Y2p3YmJz&utm_medium=cps&utm_campaign=201905)** | 中國大陸（個人普惠） | 個人實名認證（免學生認證） | **個人普惠替代方案**：可透過個人新客/普惠專區選購高性價比 Flexus L 等入門雲端伺服器。 |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | 全球（視學校授權） | 學校信箱 | 微軟免費 Office 365 教育版，須視所屬學校是否採購授權。 |
 | **[Pantheon 學生版](https://pantheon.io/industry-solutions/education)** | 全球 | 學校信箱 | 專業高效能網站託管平台，提供免費試用與教育方案。 |
+
+---
+
+## 🌐 免費建站與開發資源
+
+> 💡 **說明**：本專區彙整面向所有開發者的**長期免費建站基建**（無需學生認證）以及**網域比價與優惠收集**，適合架設個人部落格、課程專案、畢業專題與獨立 SaaS 原型。
+
+### 🚀 免費託管、網路、資料庫與郵件（非學生專屬）
+
+| 項目 | 類別 | 使用門檻 | 核心免費資源與說明 |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare](https://www.cloudflare.com/)** | CDN / 邊緣運算 / 儲存 | 免費註冊 | 提供免費 **CDN、DNS 解析、自動 SSL**，以及 **Workers、Pages、D1、R2** 等免費方案，零成本建站首選。 |
+| **[Vercel](https://vercel.com/pricing)** | 網頁與全端託管 | 免費註冊 | **Hobby 免費方案**支援 Next.js、Astro、React 等前端與全端專案 Git 自動部署及全球邊緣加速（限非商業個人專案）。 |
+| **[GitHub Pages](https://pages.github.com/)** | 靜態網站託管 | GitHub 帳號 | 免費託管開源儲存庫的靜態網站、文件與個人部落格，原生支援自訂網域與自動 HTTPS。 |
+| **[Netlify](https://www.netlify.com/pricing/)** | 靜態與 Jamstack 託管 | 免費註冊 | 提供免費靜態網站託管、Git 自動建置預覽與 Serverless Functions，適合部落格與輕量前端專案。 |
+| **[Render](https://render.com/pricing)** | Web 服務與靜態託管 | 免費註冊 | 支援免費託管靜態網站與輕量後端 Web 服務（免費 Web 服務閒置一段時間後會自動休眠，首次喚醒有延遲）。 |
+| **[Fly.io](https://docs.fly.io/about/pricing)** | 邊緣容器託管 | 註冊並綁卡 | 按量計費的全球邊緣容器平台，適合部署小型 Docker 後端與全端應用（實際計費與小額帳單減免以官方即時定價頁為準）。 |
+| **[Neon](https://neon.com/pricing)** | Serverless 資料庫 | 免費註冊 | 提供 **Serverless PostgreSQL** 免費方案，支援按需自動縮容與資料庫分支，非常適合搭配 Vercel 等無伺服器平台。 |
+| **[Supabase](https://supabase.com/pricing)** | 開源 BaaS / 資料庫 | 免費註冊 | 提供免費 **PostgreSQL 資料庫**、使用者認證（Auth）、物件儲存與 Edge Functions（免費專案長期無活動會自動暫停）。 |
+| **[Turso](https://turso.tech/pricing)** | 邊緣資料庫 | 免費註冊 | 基於 libSQL 的分散式邊緣 **SQLite** 資料庫，免費方案適合低延遲、讀多寫少的輕量全端應用。 |
+| **[Upstash](https://upstash.com/pricing/redis)** | 快取與佇列 | 免費註冊 | 提供 **Serverless Redis** 與訊息佇列免費方案，按請求計費，適合 Serverless 專案的快取、會話與限流。 |
+| **[Resend](https://resend.com/pricing)** | 交易郵件 API | 免費註冊 | 面向開發者的現代寄信 API，免費方案提供每月 **3,000 封**（每日 100 封）發送額度，支援自訂網域。 |
+
+### 🏷️ 網域比價與優惠收集
+
+| 項目 | 類別 | 使用門檻 | 核心功能與說明 |
+| :--- | :--- | :--- | :--- |
+| **[FooDomain](https://foodomain.com/)** | 網域比價與優惠 | 免費瀏覽 | 彙整 **70+ 網域註冊商**的即時註冊、續約與轉移價格比較，支援查詢 **3 年綜合成本**、網域可用性與最新優惠碼，快速找到划算可靠的網域註冊管道。 |
 
 ---
 

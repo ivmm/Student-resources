@@ -30,7 +30,7 @@ Ce dépôt rassemble des réductions légitimes et des avantages gratuits réser
 
 ### 🧭 Navigation rapide
 
-[🎒 Packs Étudiants](#-packs-étudiants) · [🤖 Outils IA](#-outils-ia) · [⌨️ Services Cloud](#️-services-cloud) · [💻 Matériel](#-matériel) · [💿 Logiciels & Abonnements](#-logiciels--abonnements) · [✈️ Voyages](#️-voyages) · [📝 Outils & Sites recommandés](#-outils--sites-recommandés)
+[🎒 Packs Étudiants](#-packs-étudiants) · [🤖 Outils IA](#-outils-ia) · [⌨️ Services Cloud](#️-services-cloud) · [🌐 Hébergement & Ressources Dev gratuites](#-hébergement--ressources-dev-gratuites) · [💻 Matériel](#-matériel) · [💿 Logiciels & Abonnements](#-logiciels--abonnements) · [✈️ Voyages](#️-voyages) · [📝 Outils & Sites recommandés](#-outils--sites-recommandés)
 
 ---
 
@@ -79,6 +79,34 @@ Ce dépôt rassemble des réductions légitimes et des avantages gratuits réser
 | :--- | :--- | :--- | :--- |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | Mondial (selon établissement) | E-mail universitaire | Accès gratuit à Microsoft 365 Éducation si votre établissement est éligible. |
 | **[Pantheon for Education](https://pantheon.io/industry-solutions/education)** | Mondial | E-mail universitaire | Essai gratuit et offres éducatives pour l'hébergement web haute performance. |
+
+---
+
+## 🌐 Hébergement & Ressources Dev gratuites
+
+> 💡 **Note** : Cette section regroupe des **infrastructures web gratuites** accessibles à tous les développeurs (sans justificatif étudiant) ainsi qu'un **comparateur de bons plans domaines**, idéal pour portfolios, projets de cours et prototypes.
+
+### 🚀 Hébergement, Edge, Bases de données & E-mail gratuits (non réservé aux étudiants)
+
+| Ressource | Catégorie | Accès | Offre gratuite & Remarques |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare](https://www.cloudflare.com/)** | CDN / Edge / Stockage | Inscription gratuite | **CDN, DNS et SSL** gratuits, plus des niveaux gratuits généreux pour **Workers, Pages, D1 et R2**. |
+| **[Vercel](https://vercel.com/pricing)** | Hébergement Web & Full-Stack | Inscription gratuite | **Plan Hobby gratuit** avec déploiement Git automatique et réseau edge mondial pour Next.js, Astro et apps frontend (usage personnel non commercial). |
+| **[GitHub Pages](https://pages.github.com/)** | Hébergement statique | Compte GitHub | Hébergement gratuit de sites statiques depuis vos dépôts GitHub avec domaine personnalisé et HTTPS automatique. |
+| **[Netlify](https://www.netlify.com/pricing/)** | Hébergement statique & Jamstack | Inscription gratuite | Hébergement statique gratuit avec aperçus Git et Serverless Functions pour blogs et apps légères. |
+| **[Render](https://render.com/pricing)** | Services Web & Sites statiques | Inscription gratuite | Hébergement gratuit de sites statiques et petits backends web (les services gratuits se mettent en veille après inactivité). |
+| **[Fly.io](https://docs.fly.io/about/pricing)** | Hébergement conteneurs Edge | Inscription + carte | Plateforme mondiale de conteneurs facturée à l'usage pour petits backends Docker (voir la page tarifaire officielle pour les conditions actuelles). |
+| **[Neon](https://neon.com/pricing)** | Base de données Serverless | Inscription gratuite | Niveau gratuit **PostgreSQL Serverless** avec mise à l'échelle automatique et branching de base de données. |
+| **[Supabase](https://supabase.com/pricing)** | BaaS Open Source / BDD | Inscription gratuite | **PostgreSQL** gratuit avec Auth, Storage et Edge Functions (les projets gratuits sont mis en pause après inactivité prolongée). |
+| **[Turso](https://turso.tech/pricing)** | Base de données Edge | Inscription gratuite | Base **SQLite (libSQL)** distribuée en périphérie avec offre gratuite adaptée aux apps rapides orientées lecture. |
+| **[Upstash](https://upstash.com/pricing/redis)** | Cache & Files | Inscription gratuite | Offre gratuite pour **Redis Serverless** et files de messages, idéale pour le cache, les sessions et le rate-limiting. |
+| **[Resend](https://resend.com/pricing)** | API E-mail transactionnel | Inscription gratuite | API d'envoi d'e-mails moderne avec **3 000 e-mails/mois** gratuits (100/jour) et support de domaine personnalisé. |
+
+### 🏷️ Comparateur de Domaines & Codes Promo
+
+| Ressource | Catégorie | Accès | Fonctionnalités clés & Remarques |
+| :--- | :--- | :--- | :--- |
+| **[FooDomain](https://foodomain.com/)** | Comparateur de domaines | Accès gratuit | Compare les prix d'enregistrement, renouvellement et transfert chez **70+ registrars**, avec **coût total sur 3 ans**, vérification de disponibilité et codes promo en direct. |
 
 ---
 
