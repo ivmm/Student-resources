@@ -79,6 +79,7 @@ This repository curates legitimate discounts and free perks available to verifie
 | :--- | :--- | :--- | :--- |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | Global (school-dependent) | School email | Free Microsoft 365 Education access if your institution participates. |
 | **[Pantheon for Education](https://pantheon.io/industry-solutions/education)** | Global | School email | Free trial and academic plans for high-performance website hosting. |
+| **[Simafri VPS for Students](https://www.simafri.com/en/free-vps-for-students/)** | Global (partner schools only) | Application, enrollment confirmed by the school | **Free VPS for 10 months** (1 vCPU, 2 GB RAM, 20 GB NVMe, root SSH) for students whose school partners with Fondation Simafri. |
 
 ---
 

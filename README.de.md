@@ -79,6 +79,7 @@ Dieses Repository sammelt legale Rabatte und kostenlose Vorteile für Studierend
 | :--- | :--- | :--- | :--- |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | Weltweit (hochschulabhängig) | Hochschul-E-Mail | Kostenloses Microsoft 365 Education, sofern deine Hochschule teilnimmt. |
 | **[Pantheon for Education](https://pantheon.io/industry-solutions/education)** | Weltweit | Hochschul-E-Mail | Kostenlose Testversion und Bildungspläne für professionelles Webhosting. |
+| **[Simafri VPS for Students](https://www.simafri.com/de/kostenloser-vps-fuer-studenten/)** | Weltweit (nur Partnerhochschulen) | Bewerbung, Einschreibung von der Hochschule bestätigt | **Kostenloser VPS für 10 Monate** (1 vCPU, 2 GB RAM, 20 GB NVMe, Root-SSH) für Studierende an Partnerhochschulen der Fondation Simafri. |
 
 ---
 

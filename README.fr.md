@@ -79,6 +79,7 @@ Ce dépôt rassemble des réductions légitimes et des avantages gratuits réser
 | :--- | :--- | :--- | :--- |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | Mondial (selon établissement) | E-mail universitaire | Accès gratuit à Microsoft 365 Éducation si votre établissement est éligible. |
 | **[Pantheon for Education](https://pantheon.io/industry-solutions/education)** | Mondial | E-mail universitaire | Essai gratuit et offres éducatives pour l'hébergement web haute performance. |
+| **[Simafri VPS for Students](https://www.simafri.com/fr/vps-gratuit-etudiant/)** | Mondial (écoles partenaires uniquement) | Candidature, inscription confirmée par l'école | **VPS gratuit pendant 10 mois** (1 vCPU, 2 Go de RAM, 20 Go NVMe, accès root SSH) pour les étudiants des écoles partenaires de la Fondation Simafri. |
 
 ---
 
