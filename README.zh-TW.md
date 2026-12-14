@@ -91,6 +91,7 @@
 | **[華為雲普惠上雲專區](https://activity.huaweicloud.com/discount_area_v5/index.html?fromacct=ab424a84-21f7-4683-b04c-dd9a22d4db6c&utm_source=Y2p3YmJz&utm_medium=cps&utm_campaign=201905)** | 中國大陸（個人普惠） | 個人實名認證（免學生認證） | **個人普惠替代方案**：可透過個人新客/普惠專區選購高性價比 Flexus L 等入門雲端伺服器。 |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | 全球（視學校授權） | 學校信箱 | 微軟免費 Office 365 教育版，須視所屬學校是否採購授權。 |
 | **[Pantheon 學生版](https://pantheon.io/industry-solutions/education)** | 全球 | 學校信箱 | 專業高效能網站託管平台，提供免費試用與教育方案。 |
+| **[Simafri VPS for Students](https://www.simafri.com/en/free-vps-for-students/)** | 全球（僅限合作院校） | 線上申請，由學校確認在學身分 | Fondation Simafri 為合作院校的學生免費提供 **10 個月** VPS（1 vCPU、2 GB 記憶體、20 GB NVMe、root SSH）。 |
 
 ---
 
