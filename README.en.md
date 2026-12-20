@@ -173,6 +173,7 @@ This repository curates legitimate discounts and free perks available to verifie
 | **[CloudConvert](https://cloudconvert.com/)** | Online file converter supporting 200+ formats. |
 | **[Smallpdf](https://smallpdf.com/)** | Online PDF conversion, compression, and editing toolkit. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Automatically syncs course files from Canvas LMS. |
+| **[Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)** | Free, no-signup 24-hour caffeine decay and bedtime cutoff calculator for coffee, matcha, tea, and study drinks (EFSA 2–8 h half-life range) with `.ics` cutoff reminders. |
 
 ---
 

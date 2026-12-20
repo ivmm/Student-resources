@@ -173,6 +173,7 @@ Dieses Repository sammelt legale Rabatte und kostenlose Vorteile für Studierend
 | **[CloudConvert](https://cloudconvert.com/)** | Online-Dateikonverter für über 200 Formate. |
 | **[Smallpdf](https://smallpdf.com/)** | Online-Toolkit zum Konvertieren, Komprimieren und Bearbeiten von PDFs. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Synchronisiert automatisch Kursdateien aus Canvas LMS. |
+| **[Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)** | Kostenloser 24-Stunden-Koffein-Halbwertszeit- und Schlafenszeit-Cutoff-Rechner ohne Anmeldung für Kaffee, Matcha und Tee inkl. `.ics`-Kalendererinnerungen für Lernphasen. |
 
 ---
 

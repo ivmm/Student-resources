@@ -173,6 +173,7 @@ Este repositorio recopila descuentos legítimos y beneficios gratuitos para estu
 | **[CloudConvert](https://cloudconvert.com/)** | Conversor de archivos en línea compatible con más de 200 formatos. |
 | **[Smallpdf](https://smallpdf.com/)** | Herramientas en línea para convertir, comprimir y editar PDF. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Sincroniza automáticamente archivos de cursos desde Canvas LMS. |
+| **[Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)** | Calculadora gratuita y sin registro de vida media de cafeína en 24 h y hora límite antes de dormir para café, matcha y té, con recordatorios `.ics` para sesiones de estudio. |
 
 ---
 

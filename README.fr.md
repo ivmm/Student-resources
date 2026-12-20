@@ -173,6 +173,7 @@ Ce dépôt rassemble des réductions légitimes et des avantages gratuits réser
 | **[CloudConvert](https://cloudconvert.com/)** | Convertisseur de fichiers en ligne prenant en charge plus de 200 formats. |
 | **[Smallpdf](https://smallpdf.com/)** | Boîte à outils en ligne pour convertir, compresser et éditer des PDF. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Synchronisation automatique des supports de cours depuis Canvas LMS. |
+| **[Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)** | Calculateur gratuit et sans inscription de demi-vie de la caféine sur 24 h et d'heure limite avant le coucher pour café, matcha et thé, avec rappels `.ics` pour les révisions. |
 
 ---
 

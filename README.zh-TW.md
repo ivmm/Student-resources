@@ -216,6 +216,7 @@
 | **[CloudConvert](https://cloudconvert.com/)** | 支援 200+ 格式的線上檔案轉檔工具。 |
 | **[Smallpdf](https://smallpdf.com/)** | 實用的線上 PDF 轉檔、壓縮與合併工具。 |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | 自動同步 Canvas-LMS 課程講義與檔案。 |
+| **[Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)** | 免費免登入的 24 小時咖啡因半衰期與睡前截止時間計算器，支援咖啡、抹茶、綠茶與瓶裝茶飲，協助備考與趕報告時妥善規劃提神與作息，並支援匯出 `.ics` 每日提醒。 |
 
 ---
 
