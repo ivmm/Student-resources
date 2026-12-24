@@ -143,7 +143,6 @@ This repository curates legitimate discounts and free perks available to verifie
 | **[Liite](https://liite.co/education)** | Global | School email | **60% off** yearly Pro and Business plans (renewable annually) for link-in-bio pages, lightweight websites, short links, and QR codes. |
 | **[Minecraft Education](https://education.minecraft.net/en-us/licensing)** | Global | School account / License | Free trial available; full access requires a license (many schools provide accounts). |
 | **[Notion Education](https://www.notion.so/student)** | Global | School email / GitHub Student Pack | **Free** Notion Plus plan for individual students and educators. |
-| **[Taskade](https://www.taskade.com)** | Global | Contact support with student proof | **Free** Pro upgrade for collaborative tasks, notes, and mind maps. |
 | **[Apple Music Student](https://support.apple.com/en-us/106008)** | Global | UNiDAYS | Discounted student subscription for up to **48 months** (bundled Apple TV availability varies by region). |
 | **[Spotify Premium Student](https://www.spotify.com/student/)** | Supported regions | SheerID | Discounted Premium Student subscription (pricing and bundled perks vary by country). |
 | **[Miro for Education](https://miro.com/education-whiteboard/)** | Global | School email / Student proof | **Free 2-year** renewable team workspace for collaborative online whiteboarding with unlimited boards. |

@@ -143,7 +143,6 @@ Dieses Repository sammelt legale Rabatte und kostenlose Vorteile für Studierend
 | **[Liite](https://liite.co/education)** | Weltweit | Hochschul-E-Mail | **60 % Rabatt** auf Jahrespläne Pro und Business (jährlich verlängerbar) für Link-in-Bio-Seiten, kleine Websites, Kurzlinks und QR-Codes. |
 | **[Minecraft Education](https://education.minecraft.net/en-us/licensing)** | Weltweit | Schulkonto / Lizenz | Kostenlose Testversion; vollständige Nutzung erfordert eine Lizenz (oft über die Schule bereitgestellt). |
 | **[Notion Education](https://www.notion.so/student)** | Weltweit | Hochschul-E-Mail / GitHub Student Pack | **Kostenloser** Notion Plus-Plan für einzelne Studierende und Lehrende. |
-| **[Taskade](https://www.taskade.com)** | Weltweit | Support mit Studiennachweis kontaktieren | **Kostenloses** Pro-Upgrade für Aufgaben, Notizen und Mindmaps. |
 | **[Apple Music Student](https://support.apple.com/en-us/106008)** | Weltweit | UNiDAYS | Vergünstigtes Studentenabo für bis zu **48 Monate** (Apple-TV-Bundle regional abhängig). |
 | **[Spotify Premium Student](https://www.spotify.com/student/)** | Unterstützte Länder | SheerID | Vergünstigtes Premium-Studentenabo (Preise und Zusatzleistungen je nach Land). |
 | **[Miro for Education](https://miro.com/education-whiteboard/)** | Weltweit | Hochschul-E-Mail / Nachweis | **2 Jahre kostenloser** (verlängerbarer) Team-Workspace für kollaborative Online-Whiteboards mit unbegrenzten Boards. |
