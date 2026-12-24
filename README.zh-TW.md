@@ -167,7 +167,6 @@
 | :--- | :--- | :--- | :--- |
 | **[Notion](https://www.notion.so/student)** | 全球 | 學校信箱 / GitHub 學生包 | **免費**升級 Plus 個人教育版，整合筆記、知識庫與任務管理的協作平台。 |
 | **[Miro for Education](https://miro.com/education-whiteboard/)** | 全球 | 學校信箱 / 學生證明 | **免費 2 年**（可續期）線上協作白板團隊版，支援無限畫板，分組討論與腦力激盪利器。 |
-| **[Taskade](https://www.taskade.com)** | 全球 | 聯繫客服提供學生證明 | **免費**升級專業版，結合待辦清單、心智圖、筆記與即時協作。 |
 | **[語雀 公益計畫](https://www.yuque.com/about/welfare)** | 中國大陸 | `.edu.cn` 教育信箱 | **免費 1 年**個人專業版公益計畫（在學期間每年可續訂），文件與知識庫協作工具。 |
 | **[WPS Office 教育專區](https://www.wps.cn/)** | 中國大陸 | 學信網 / 校園認證 | 於官網或 App 進入學生/教育專區認證，享專屬範本與 PDF 等學習辦公權益。 |
 | **[滴答清單](https://www.dida365.com/education)** | 中國大陸 / 全球 | 教育信箱 | **75 折優惠**（原價 139 元/年，優惠價 99 元/年），跨平台 GTD 時間管理工具。 |

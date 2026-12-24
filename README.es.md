@@ -143,7 +143,6 @@ Este repositorio recopila descuentos legítimos y beneficios gratuitos para estu
 | **[Liite](https://liite.co/education)** | Global | Correo universitario | **60 % de descuento** en los planes anuales Pro y Business (renovable anualmente) para páginas link-in-bio, sitios ligeros, enlaces cortos y códigos QR. |
 | **[Minecraft Education](https://education.minecraft.net/en-us/licensing)** | Global | Cuenta escolar / Licencia | Prueba gratuita disponible; el uso completo requiere licencia (muchas escuelas la proporcionan). |
 | **[Notion Education](https://www.notion.so/student)** | Global | Correo universitario / GitHub Student Pack | Plan Notion Plus **gratuito** para estudiantes y educadores individuales. |
-| **[Taskade](https://www.taskade.com)** | Global | Contactar soporte con comprobante | Actualización **gratuita** a Pro para tareas, notas y mapas mentales colaborativos. |
 | **[Apple Music Estudiantes](https://support.apple.com/en-us/106008)** | Global | UNiDAYS | Tarifa estudiantil hasta por **48 meses** (la disponibilidad de Apple TV incluido varía por región). |
 | **[Spotify Premium Estudiantes](https://www.spotify.com/student/)** | Regiones elegibles | SheerID | Suscripción Premium Estudiantes con descuento (precios y beneficios varían según el país). |
 | **[Miro for Education](https://miro.com/education-whiteboard/)** | Global | Correo universitario / Comprobante | Espacio de equipo **gratuito durante 2 años** (renovable) para pizarras colaborativas en línea con tableros ilimitados. |

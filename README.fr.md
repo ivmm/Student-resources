@@ -143,7 +143,6 @@ Ce dépôt rassemble des réductions légitimes et des avantages gratuits réser
 | **[Liite](https://liite.co/education)** | Mondial | E-mail universitaire | **-60 %** sur les forfaits annuels Pro et Business (renouvelable chaque année) pour pages link-in-bio, petits sites, liens courts et QR codes. |
 | **[Minecraft Education](https://education.minecraft.net/en-us/licensing)** | Mondial | Compte scolaire / Licence | Essai gratuit disponible ; l'utilisation complète nécessite une licence (souvent fournie par l'école). |
 | **[Notion Education](https://www.notion.so/student)** | Mondial | E-mail universitaire / GitHub Student Pack | Plan Notion Plus **gratuit** pour les étudiants et enseignants individuels. |
-| **[Taskade](https://www.taskade.com)** | Mondial | Contacter le support avec justificatif | Passage **gratuit** au plan Pro pour tâches, notes et cartes mentales collaboratives. |
 | **[Apple Music Étudiant](https://support.apple.com/en-us/106008)** | Mondial | UNiDAYS | Tarif étudiant jusqu'à **48 mois** (l'accès inclus à Apple TV varie selon la région). |
 | **[Spotify Premium Étudiant](https://www.spotify.com/student/)** | Pays éligibles | SheerID | Abonnement Premium Étudiant à tarif réduit (tarifs et bonus variables selon le pays). |
 | **[Miro for Education](https://miro.com/education-whiteboard/)** | Mondial | E-mail universitaire / Justificatif | Espace d'équipe **gratuit pendant 2 ans** (renouvelable) pour tableaux blancs collaboratifs illimités. |
