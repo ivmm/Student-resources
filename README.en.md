@@ -139,6 +139,7 @@ This repository curates legitimate discounts and free perks available to verifie
 | **[RaiDrive Education / Academic](https://www.raidrive.com/pricing)** | Global | School email | Mount cloud storage as local drives; offers free Education tier and heavily discounted Academic tier. |
 | **[OnTheHub](https://onthehub.com/)** | Global | School email / Institution check | Academic software marketplace with discounts on Parallels, VMware, and more. |
 | **[Student App Centre](https://www.studentappcentre.com/)** | Global | School email / Student ID | Curated student discounts on indie apps like PDF Expert, Downie, and CleanShot X. |
+| **[DevDeals](https://devdeals.dev/student-discounts)** | Global | Set by each vendor | Index of student offers for AI and developer tools, each linked to the vendor's official page and dated. Also lists the tools that state they have no student discount. |
 | **[Setapp](https://setapp.com/educational-discount)** | Global | School email | **20% off** educational discount for the macOS curated app subscription ([app list](https://setapp.com/apps)). |
 | **[Liite](https://liite.co/education)** | Global | School email | **60% off** yearly Pro and Business plans (renewable annually) for link-in-bio pages, lightweight websites, short links, and QR codes. |
 | **[Minecraft Education](https://education.minecraft.net/en-us/licensing)** | Global | School account / License | Free trial available; full access requires a license (many schools provide accounts). |

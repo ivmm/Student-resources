@@ -156,6 +156,7 @@
 | **[RaiDrive 教育/學術計畫](https://www.raidrive.com/pricing)** | 全球 | 學校教育信箱 | 將雲端硬碟掛載為本機磁碟的工具，支援申請免費 Education 計畫或高折扣 Academic 計畫。 |
 | **[OnTheHub 教育商店](https://onthehub.com/)** | 全球 | 學校信箱 / 機構驗證 | 學術軟體折扣平台，涵蓋 Parallels Desktop、VMware 等多款軟體教育折扣。 |
 | **[Student App Centre](https://www.studentappcentre.com/)** | 全球 | 學校信箱 / 學生證 | 彙整 PDF Expert、Downie、CleanShot X 等數十款歐美獨立軟體教育優惠。 |
+| **[DevDeals](https://devdeals.dev/student-discounts)** | 全球 | 以各廠商要求為準 | 英文索引頁，彙整 AI 與開發者工具的學生優惠，逐一連結廠商官方頁面並標註查核日期，也列出明確表示沒有學生優惠的工具。 |
 | **[Setapp](https://setapp.com/educational-discount)** | 全球 | 學校信箱 | **8 折優惠（20% off）**，macOS 訂閱制應用商店，單一訂閱暢享數十款付費軟體（[可用清單](https://setapp.com/apps)）。 |
 | **[Liite](https://liite.co/education)** | 全球 | 學校信箱 | **4 折優惠（60% off）**（僅限年繳 Pro / Business，可按年續期），個人主頁與輕量建站、短網址及 QR Code 工具。 |
 | **[Minecraft Education](https://education.minecraft.net/en-us/licensing)** | 全球 | 學校帳號 / 授權 | 提供免費試用，正式使用需授權（部分學校已統一採購，可直接以學校帳號登入）。 |
