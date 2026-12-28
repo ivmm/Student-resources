@@ -139,6 +139,7 @@ Dieses Repository sammelt legale Rabatte und kostenlose Vorteile für Studierend
 | **[RaiDrive Education / Academic](https://www.raidrive.com/pricing)** | Weltweit | Hochschul-E-Mail | Cloud-Speicher als lokales Laufwerk einbinden; kostenloser Education-Tarif und stark rabattierter Academic-Tarif. |
 | **[OnTheHub](https://onthehub.com/)** | Weltweit | Hochschul-E-Mail / Prüfung | Akademischer Software-Shop mit Rabatten auf Parallels, VMware u. v. m. |
 | **[Student App Centre](https://www.studentappcentre.com/)** | Weltweit | Hochschul-E-Mail / Ausweis | Kuratierte Studentenrabatte für Indie-Apps wie PDF Expert, Downie und CleanShot X. |
+| **[DevDeals](https://devdeals.dev/student-discounts)** | Weltweit | Je nach Anbieter | Englischsprachige Übersicht der Studentenangebote für KI- und Entwicklertools, jeweils mit Link zur offiziellen Anbieterseite und Prüfdatum. Nennt auch Tools, die ausdrücklich keinen Studentenrabatt anbieten. |
 | **[Setapp](https://setapp.com/educational-discount)** | Weltweit | Hochschul-E-Mail | **20 % Bildungsrabatt** auf das macOS-App-Abo ([App-Liste](https://setapp.com/apps)). |
 | **[Liite](https://liite.co/education)** | Weltweit | Hochschul-E-Mail | **60 % Rabatt** auf Jahrespläne Pro und Business (jährlich verlängerbar) für Link-in-Bio-Seiten, kleine Websites, Kurzlinks und QR-Codes. |
 | **[Minecraft Education](https://education.minecraft.net/en-us/licensing)** | Weltweit | Schulkonto / Lizenz | Kostenlose Testversion; vollständige Nutzung erfordert eine Lizenz (oft über die Schule bereitgestellt). |
