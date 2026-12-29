@@ -216,6 +216,7 @@
 | **[CloudConvert](https://cloudconvert.com/)** | 支持 200+ 格式的在线文件转码利器。 |
 | **[Smallpdf](https://smallpdf.com/)** | 便捷的在线 PDF 转换、压缩与合并工具。 |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | 自动同步 Canvas-LMS 课程课件与文件。 |
+| **[Student Perks Anywhere](https://mamun-abdu.github.io/student-perks-anywhere/)** | 面向美国以外学生的免费工具、课程与奖学金项目目录（英文），逐项注明申请资格、所需证明及是否需要银行卡。 |
 
 ---
 

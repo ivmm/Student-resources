@@ -173,6 +173,7 @@ Dieses Repository sammelt legale Rabatte und kostenlose Vorteile für Studierend
 | **[CloudConvert](https://cloudconvert.com/)** | Online-Dateikonverter für über 200 Formate. |
 | **[Smallpdf](https://smallpdf.com/)** | Online-Toolkit zum Konvertieren, Komprimieren und Bearbeiten von PDFs. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Synchronisiert automatisch Kursdateien aus Canvas LMS. |
+| **[Student Perks Anywhere](https://mamun-abdu.github.io/student-perks-anywhere/)** | Verzeichnis kostenloser Tools, Kurse und Stipendienprogramme für Studierende außerhalb der USA, jeweils mit Voraussetzungen, Nachweis und Kartenpflicht. |
 
 ---
 

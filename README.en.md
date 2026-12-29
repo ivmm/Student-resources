@@ -173,6 +173,7 @@ This repository curates legitimate discounts and free perks available to verifie
 | **[CloudConvert](https://cloudconvert.com/)** | Online file converter supporting 200+ formats. |
 | **[Smallpdf](https://smallpdf.com/)** | Online PDF conversion, compression, and editing toolkit. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Automatically syncs course files from Canvas LMS. |
+| **[Student Perks Anywhere](https://mamun-abdu.github.io/student-perks-anywhere/)** | Directory of free tools, courses and fellowships for students outside the US, with eligibility, proof and card requirements for each. |
 
 ---
 

@@ -173,6 +173,7 @@ Este repositorio recopila descuentos legítimos y beneficios gratuitos para estu
 | **[CloudConvert](https://cloudconvert.com/)** | Conversor de archivos en línea compatible con más de 200 formatos. |
 | **[Smallpdf](https://smallpdf.com/)** | Herramientas en línea para convertir, comprimir y editar PDF. |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | Sincroniza automáticamente archivos de cursos desde Canvas LMS. |
+| **[Student Perks Anywhere](https://mamun-abdu.github.io/student-perks-anywhere/)** | Directorio de herramientas, cursos y becas gratuitos para estudiantes fuera de EE. UU., con los requisitos, la prueba necesaria y si se pide tarjeta. |
 
 ---
 
