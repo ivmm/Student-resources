@@ -216,6 +216,7 @@
 | **[CloudConvert](https://cloudconvert.com/)** | 支援 200+ 格式的線上檔案轉檔工具。 |
 | **[Smallpdf](https://smallpdf.com/)** | 實用的線上 PDF 轉檔、壓縮與合併工具。 |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | 自動同步 Canvas-LMS 課程講義與檔案。 |
+| **[Student Perks Anywhere](https://mamun-abdu.github.io/student-perks-anywhere/)** | 面向美國以外學生的免費工具、課程與獎學金計畫目錄（英文），逐項註明申請資格、所需證明及是否需要銀行卡。 |
 
 ---
 
