@@ -101,6 +101,7 @@ Este repositorio recopila descuentos legítimos y beneficios gratuitos para estu
 | **[Turso](https://turso.tech/pricing)** | Base de datos Edge | Registro gratuito | Base **SQLite (libSQL)** distribuida en el edge con plan gratuito orientado a apps rápidas con alta lectura. |
 | **[Upstash](https://upstash.com/pricing/redis)** | Caché y Colas | Registro gratuito | Plan gratuito de **Redis Serverless** y colas de mensajes, ideal para caché, sesiones y rate limiting. |
 | **[Resend](https://resend.com/pricing)** | API de Correo transaccional | Registro gratuito | API moderna de correo para desarrolladores con **3,000 correos/mes** gratis (100/día) y soporte de dominio propio. |
+| **[12happy](https://www.12hpy.com/es/free-uptime-monitoring?utm_source=student-resources&utm_medium=list&utm_campaign=free-tier)** | Monitorización de disponibilidad | Registro gratuito | Plan gratuito: **50 monitores con comprobaciones cada 5 minutos** (HTTP, palabra clave, ping, puerto TCP), aviso por correo electrónico, Slack, Discord o Telegram cuando un sitio web o una API deja de responder, además de una página de estado pública. Interfaz en inglés. |
 
 ### 🏷️ Comparador de Dominios y Ofertas
 

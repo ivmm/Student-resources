@@ -113,6 +113,7 @@
 | **[Turso](https://turso.tech/pricing)** | 边缘数据库 | 免费注册 | 基于 libSQL 的分布式边缘 **SQLite** 数据库，免费档适合低延迟读多写少的轻量全栈应用。 |
 | **[Upstash](https://upstash.com/pricing/redis)** | 缓存与队列 | 免费注册 | 提供 **Serverless Redis** 与消息队列免费档，按请求计费，适合 Serverless 项目的缓存、会话与限流。 |
 | **[Resend](https://resend.com/pricing)** | 事务邮件 API | 免费注册 | 面向开发者的现代邮件发送 API，免费档提供每月 **3,000 封**（每日 100 封）发送额度，支持自定义域名。 |
+| **[12happy](https://www.12hpy.com/zh/free-uptime-monitoring?utm_source=student-resources&utm_medium=list&utm_campaign=free-tier)** | 网站监控 | 免费注册 | 免费版提供 **50 个监控项，每 5 分钟检测一次**（HTTP、关键词、Ping、TCP 端口），网站或 API 无响应时通过邮件、Slack、Discord 或 Telegram 通知，并附 1 个公开状态页。界面和通知均为英文；检测节点在纽约、阿姆斯特丹和特拉维夫，无法判断网站在中国大陆境内能否访问。 |
 
 ### 🏷️ 域名比价与优惠收集
 
