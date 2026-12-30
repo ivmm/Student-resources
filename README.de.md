@@ -101,6 +101,7 @@ Dieses Repository sammelt legale Rabatte und kostenlose Vorteile für Studierend
 | **[Turso](https://turso.tech/pricing)** | Edge-Datenbank | Kostenlose Registrierung | Verteilte Edge-**SQLite (libSQL)**-Datenbank mit kostenlosem Tarif für schnelle, leselastige Apps. |
 | **[Upstash](https://upstash.com/pricing/redis)** | Cache & Queues | Kostenlose Registrierung | Kostenloser Tarif für **Serverless Redis** und Queues—ideal für Caching, Sessions und Rate-Limiting. |
 | **[Resend](https://resend.com/pricing)** | Transaktions-E-Mail-API | Kostenlose Registrierung | Moderne Entwickler-E-Mail-API mit **3.000 E-Mails/Monat** (100/Tag) im kostenlosen Tarif inkl. eigener Domain. |
+| **[12happy](https://www.12hpy.com/de/free-uptime-monitoring?utm_source=student-resources&utm_medium=list&utm_campaign=free-tier)** | Uptime-Monitoring | Kostenlose Registrierung | Kostenloser Tarif mit **50 Monitoren, alle 5 Minuten geprüft** (HTTP, Keyword, Ping, TCP-Port): Benachrichtigung per E-Mail, Slack, Discord oder Telegram, wenn eine Website oder API nicht mehr antwortet, dazu eine öffentliche Statusseite. Oberfläche auf Englisch. |
 
 ### 🏷️ Domain-Preisvergleich & Angebote
 

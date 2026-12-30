@@ -101,6 +101,7 @@ This repository curates legitimate discounts and free perks available to verifie
 | **[Turso](https://turso.tech/pricing)** | Edge Database | Free signup | Distributed edge **SQLite (libSQL)** database with a free tier tailored for low-latency, read-heavy apps. |
 | **[Upstash](https://upstash.com/pricing/redis)** | Cache & Queues | Free signup | Free tier for **Serverless Redis** and messaging queues, great for caching, sessions, and rate limiting. |
 | **[Resend](https://resend.com/pricing)** | Transactional Email API | Free signup | Developer-friendly email API with a free tier of **3,000 emails/month** (100/day) and custom domain support. |
+| **[12happy](https://www.12hpy.com/free-uptime-monitoring?utm_source=student-resources&utm_medium=list&utm_campaign=free-tier)** | Uptime Monitoring | Free signup | Free plan with **50 monitors checked every 5 minutes** (HTTP, keyword, ping, TCP port): email, Slack, Discord or Telegram alerts when a site or API stops responding, plus one public status page. Interface in English. |
 
 ### 🏷️ Domain Deals & Price Comparison
 

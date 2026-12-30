@@ -113,6 +113,7 @@
 | **[Turso](https://turso.tech/pricing)** | 邊緣資料庫 | 免費註冊 | 基於 libSQL 的分散式邊緣 **SQLite** 資料庫，免費方案適合低延遲、讀多寫少的輕量全端應用。 |
 | **[Upstash](https://upstash.com/pricing/redis)** | 快取與佇列 | 免費註冊 | 提供 **Serverless Redis** 與訊息佇列免費方案，按請求計費，適合 Serverless 專案的快取、會話與限流。 |
 | **[Resend](https://resend.com/pricing)** | 交易郵件 API | 免費註冊 | 面向開發者的現代寄信 API，免費方案提供每月 **3,000 封**（每日 100 封）發送額度，支援自訂網域。 |
+| **[12happy](https://www.12hpy.com/zh/free-uptime-monitoring?utm_source=student-resources&utm_medium=list&utm_campaign=free-tier)** | 網站監控 | 免費註冊 | 免費方案提供 **50 個監控項目，每 5 分鐘檢測一次**（HTTP、關鍵字、Ping、TCP 連接埠），網站或 API 沒有回應時透過電子郵件、Slack、Discord 或 Telegram 通知，並附 1 個公開狀態頁。介面和通知均為英文；檢測節點位於紐約、阿姆斯特丹和特拉維夫，無法判斷網站在中國大陸境內能否開啟。 |
 
 ### 🏷️ 網域比價與優惠收集
 

@@ -101,6 +101,7 @@ Ce dépôt rassemble des réductions légitimes et des avantages gratuits réser
 | **[Turso](https://turso.tech/pricing)** | Base de données Edge | Inscription gratuite | Base **SQLite (libSQL)** distribuée en périphérie avec offre gratuite adaptée aux apps rapides orientées lecture. |
 | **[Upstash](https://upstash.com/pricing/redis)** | Cache & Files | Inscription gratuite | Offre gratuite pour **Redis Serverless** et files de messages, idéale pour le cache, les sessions et le rate-limiting. |
 | **[Resend](https://resend.com/pricing)** | API E-mail transactionnel | Inscription gratuite | API d'envoi d'e-mails moderne avec **3 000 e-mails/mois** gratuits (100/jour) et support de domaine personnalisé. |
+| **[12happy](https://www.12hpy.com/free-uptime-monitoring?utm_source=student-resources&utm_medium=list&utm_campaign=free-tier)** | Surveillance de la disponibilité | Inscription gratuite | Offre gratuite avec **50 moniteurs vérifiés toutes les 5 minutes** (HTTP, mot-clé, ping, port TCP) : alerte par e-mail, Slack, Discord ou Telegram quand un site ou une API ne répond plus, ainsi qu'une page de statut publique. Interface en anglais. |
 
 ### 🏷️ Comparateur de Domaines & Codes Promo
 
