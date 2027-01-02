@@ -91,7 +91,7 @@
 | **[华为云普惠上云专区](https://activity.huaweicloud.com/discount_area_v5/index.html?fromacct=ab424a84-21f7-4683-b04c-dd9a22d4db6c&utm_source=Y2p3YmJz&utm_medium=cps&utm_campaign=201905)** | 中国大陆（个人普惠） | 个人实名认证（无需学生认证） | **个人普惠替代方案**：原校园计划入口已调整，可通过个人新客/普惠专区选购高性价比的 Flexus L 实例等入门云服务器。 |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | 全球（视学校授权） | 学校邮箱 | 微软提供的免费 Office 365 教育版，中国大陆多数高校未接入，视学校是否采购授权而定。 |
 | **[Pantheon 学生版](https://pantheon.io/industry-solutions/education)** | 全球 | 学校邮箱 | 提供免费试用与教育方案，专业高性能网站托管平台。 |
-| **[JustMac.app](https://justmac.app/en/mac-for-students)** | 全球（Mac 位于澳大利亚） | 无需学生认证（须年满 18 岁） | 使用优惠码 **STUDENT10** 享 **9 折（10% off）**，仅限当次付款。可按天、按周或按月租用实体 Mac，在浏览器中远程操作，适合没有 Mac 但需要用 Xcode 开发 iOS 应用的同学。自动续租默认开启并按原价扣费，付款前可取消勾选。 |
+| **[JustMac.app](https://justmac.app/en/)** | 全球（Mac 位于澳大利亚） | 无需学生认证（须年满 18 岁） | 使用优惠码 **STUDENT10** 享 **9 折（10% off）**，仅限当次付款。可按天、按周或按月租用实体 Mac，在浏览器中远程操作，适合没有 Mac 但需要用 Xcode 开发 iOS 应用的同学。自动续租默认开启并按原价扣费，付款前可取消勾选。 |
 
 ---
 
