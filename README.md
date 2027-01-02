@@ -215,6 +215,7 @@
 | **[HiCyou](https://hicyou.com)** | 免费 SaaS 与创业工具目录，可浏览精选效率工具，也支持免费提交自己的独立项目。 |
 | **[CloudConvert](https://cloudconvert.com/)** | 支持 200+ 格式的在线文件转码利器。 |
 | **[Smallpdf](https://smallpdf.com/)** | 便捷的在线 PDF 转换、压缩与合并工具。 |
+| **[ChatProofPDF](https://chatproofpdf.com/)** | 纯浏览器离线将 WhatsApp .txt/.zip 聊天导出与图片转为带页码及 SHA-256 校验封面的 PDF/CSV，免注册不上传（免费提供 25 条样张，完整导出为一次性付费）。 |
 | **[Canvas File Sync](https://github.com/drew-royster/canvasFileSync)** | 自动同步 Canvas-LMS 课程课件与文件。 |
 
 ---
