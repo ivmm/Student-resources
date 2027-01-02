@@ -91,6 +91,7 @@
 | **[華為雲普惠上雲專區](https://activity.huaweicloud.com/discount_area_v5/index.html?fromacct=ab424a84-21f7-4683-b04c-dd9a22d4db6c&utm_source=Y2p3YmJz&utm_medium=cps&utm_campaign=201905)** | 中國大陸（個人普惠） | 個人實名認證（免學生認證） | **個人普惠替代方案**：可透過個人新客/普惠專區選購高性價比 Flexus L 等入門雲端伺服器。 |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | 全球（視學校授權） | 學校信箱 | 微軟免費 Office 365 教育版，須視所屬學校是否採購授權。 |
 | **[Pantheon 學生版](https://pantheon.io/industry-solutions/education)** | 全球 | 學校信箱 | 專業高效能網站託管平台，提供免費試用與教育方案。 |
+| **[JustMac.app](https://justmac.app/en/)** | 全球（Mac 位於澳洲） | 免學生認證（須年滿 18 歲） | 使用優惠碼 **STUDENT10** 享 **9 折（10% off）**，僅限當次付款。可按日、按週或按月租用實體 Mac，在瀏覽器中遠端操作，適合沒有 Mac 但需要用 Xcode 開發 iOS App 的同學。自動續租預設開啟並以原價扣款，付款前可取消勾選。 |
 
 ---
 
