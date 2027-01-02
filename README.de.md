@@ -79,6 +79,7 @@ Dieses Repository sammelt legale Rabatte und kostenlose Vorteile für Studierend
 | :--- | :--- | :--- | :--- |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | Weltweit (hochschulabhängig) | Hochschul-E-Mail | Kostenloses Microsoft 365 Education, sofern deine Hochschule teilnimmt. |
 | **[Pantheon for Education](https://pantheon.io/industry-solutions/education)** | Weltweit | Hochschul-E-Mail | Kostenlose Testversion und Bildungspläne für professionelles Webhosting. |
+| **[JustMac.app](https://justmac.app/de/)** | Weltweit (Macs stehen in Australien) | Keiner (ab 18 Jahren) | **10 % Rabatt** auf eine einzige Zahlung mit dem Code **STUDENT10**. Miete einen physischen Mac tage-, wochen- oder monatsweise, installiere Xcode darauf und arbeite im Browser. Die automatische Verlängerung ist voreingestellt und kostet den vollen Preis; du kannst sie vor dem Bezahlen abwählen. |
 
 ---
 

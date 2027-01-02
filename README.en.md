@@ -79,6 +79,7 @@ This repository curates legitimate discounts and free perks available to verifie
 | :--- | :--- | :--- | :--- |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | Global (school-dependent) | School email | Free Microsoft 365 Education access if your institution participates. |
 | **[Pantheon for Education](https://pantheon.io/industry-solutions/education)** | Global | School email | Free trial and academic plans for high-performance website hosting. |
+| **[JustMac.app](https://justmac.app/en/)** | Global (Macs are in Australia) | None (18+) | **10% off** one payment with code **STUDENT10**. Rent a physical Mac by the day, week or month, install Xcode on it and work from your browser. Auto-renewal is on by default at full price; you can uncheck it before you pay. |
 
 ---
 

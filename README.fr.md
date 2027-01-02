@@ -79,6 +79,7 @@ Ce dépôt rassemble des réductions légitimes et des avantages gratuits réser
 | :--- | :--- | :--- | :--- |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | Mondial (selon établissement) | E-mail universitaire | Accès gratuit à Microsoft 365 Éducation si votre établissement est éligible. |
 | **[Pantheon for Education](https://pantheon.io/industry-solutions/education)** | Mondial | E-mail universitaire | Essai gratuit et offres éducatives pour l'hébergement web haute performance. |
+| **[JustMac.app](https://justmac.app/fr/)** | Mondial (les Mac sont en Australie) | Aucune (18 ans et plus) | **-10 %** sur un seul paiement avec le code **STUDENT10**. Louez un Mac physique à la journée, à la semaine ou au mois, installez-y Xcode et travaillez depuis votre navigateur. Le renouvellement automatique est activé par défaut, au plein tarif ; vous pouvez le désactiver avant de payer. |
 
 ---
 
