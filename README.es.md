@@ -79,6 +79,7 @@ Este repositorio recopila descuentos legítimos y beneficios gratuitos para estu
 | :--- | :--- | :--- | :--- |
 | **[Office in Education](https://www.microsoft.com/en-us/education/products/office)** | Global (según institución) | Correo universitario | Acceso gratuito a Microsoft 365 Educación si tu institución participa. |
 | **[Pantheon for Education](https://pantheon.io/industry-solutions/education)** | Global | Correo universitario | Prueba gratuita y planes académicos para alojamiento web de alto rendimiento. |
+| **[JustMac.app](https://justmac.app/es/)** | Global (los Mac están en Australia) | No se requiere (mayores de 18 años) | **10 % de descuento** con el código **STUDENT10**, válido para un solo pago. Alquila un Mac físico por días, semanas o meses, instala Xcode y úsalo desde el navegador. La renovación automática viene activada y se cobra a precio completo; puedes desmarcarla antes de pagar. |
 
 ---
 
